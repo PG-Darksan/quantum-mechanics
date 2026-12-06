@@ -233,7 +233,7 @@
         </div>
         <div id="quiz-feedback-slot"></div>
         <div class="quiz-footer">
-          <span style="font-size:0.8rem;color:var(--text-muted);">選択肢をクリックすると物理的な解説が表示されます</span>
+          <span style="font-size:0.8rem;color:var(--text-muted);">選択肢をクリックすると物理的な解説を表示</span>
           <button type="button" class="btn btn-primary btn-sm" id="quiz-next-btn" disabled>
             ${currentIdx === QUESTIONS.length - 1 ? "結果を見る →" : "次の問題へ →"}
           </button>
@@ -261,7 +261,7 @@
           feedbackSlot.innerHTML = `
             <div class="quiz-feedback">
               <div class="quiz-feedback-head ${isRight ? "is-correct" : "is-wrong"}">
-                ${isRight ? "正解！お見事です。" : `惜しい！正解は「${letters[q.answer]}」です。`}
+                ${isRight ? "正解" : `不正解。正解は「${letters[q.answer]}」`}
               </div>
               <p style="margin:0;">${escapeHtml(q.explanation)}</p>
             </div>
@@ -278,13 +278,13 @@
 
     function renderSummary() {
       const pct = Math.round((score / QUESTIONS.length) * 100);
-      let rank = "量子見習い（まずは各章のシミュレーターを動かしてみましょう！）";
+      let rank = "量子見習い（まず各章のシミュレーターを動かそう）";
       if (score === QUESTIONS.length) {
-        rank = "ソルベー会議級マスター（全問正解！量子力学の本質を完璧に掴んでいます）";
+        rank = "ソルベー会議級マスター（全問正解。量子力学の本質を完璧に把握）";
       } else if (score >= 8) {
-        rank = "量子力学エキスパート（非常に深い理解です！）";
+        rank = "量子力学エキスパート（深い理解）";
       } else if (score >= 5) {
-        rank = "量子探求者（基本原理をしっかり押さえています）";
+        rank = "量子探求者（基本原理を把握）";
       }
 
       container.innerHTML = `
@@ -294,7 +294,7 @@
         </div>
         <h3 class="quiz-question" style="margin-bottom:10px;">${escapeHtml(rank)}</h3>
         <p style="margin-bottom:22px;">
-          気になったテーマは上の実験シミュレーターでスライダーを動かして再確認してみてください。数式と視覚直感がつながると、量子力学は驚くほどクリアに見えてきます。
+          気になったテーマは上の実験シミュレーターでスライダーを動かして再確認。数式と視覚的直感がつながると、量子力学が明快に見える。
         </p>
         <div class="control-btn-row">
           <button type="button" class="btn btn-primary" id="quiz-restart-btn">もう一度挑戦する</button>
@@ -346,7 +346,7 @@
       }
 
       if (!filtered.length) {
-        grid.innerHTML = `<p style="grid-column:1/-1;color:var(--text-muted);padding:16px 0;">該当する用語が見つかりませんでした。別のキーワードでお試しください。</p>`;
+        grid.innerHTML = `<p style="grid-column:1/-1;color:var(--text-muted);padding:16px 0;">該当する用語なし。別のキーワードで検索</p>`;
         return;
       }
 

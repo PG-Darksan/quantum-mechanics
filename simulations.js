@@ -341,12 +341,12 @@ window.QUANTUM_ATLAS_SIMS = (function () {
         statusOut.textContent = "電子放出あり";
         statusOut.className = "metric-value is-teal";
         insightEl.textContent =
-          `光子1個のエネルギー (${photonE.toFixed(2)} eV) が ${metal.name} の仕事関数 (${metal.work.toFixed(2)} eV) を上回っているため、余剰分 ${kmax.toFixed(2)} eV を最大運動エネルギーとして電子が飛び出します。光の強さを上げると「飛び出す電子の数」が増えます。`;
+          `光子1個のエネルギー (${photonE.toFixed(2)} eV) が ${metal.name} の仕事関数 (${metal.work.toFixed(2)} eV) を上回るため、余剰分 ${kmax.toFixed(2)} eV を最大運動エネルギーとして電子が飛び出す。光の強さを上げると「飛び出す電子の数」が増える。`;
       } else {
         statusOut.textContent = "放出ゼロ（閾値未満）";
         statusOut.className = "metric-value is-warm";
         insightEl.textContent =
-          `光子1個のエネルギー (${photonE.toFixed(2)} eV) が仕事関数 (${metal.work.toFixed(2)} eV) に届きません。光の強さを100%にしても電子は1個も飛び出しません。波長を ${metal.cutoff} nm より短くしてみてください。`;
+          `光子1個のエネルギー (${photonE.toFixed(2)} eV) が仕事関数 (${metal.work.toFixed(2)} eV) に届かない。光の強さを100%にしても電子は1個も飛び出さない。波長を ${metal.cutoff} nm より短くする。`;
       }
     }
 
@@ -614,12 +614,12 @@ window.QUANTUM_ATLAS_SIMS = (function () {
         modeOut.textContent = "粒子パターン（干渉消失）";
         modeOut.className = "metric-value is-warm";
         insightEl.textContent =
-          "経路観測器がONのため「どちらのスリットを通ったか」の情報が環境に刻まれ、2つの経路間の位相干渉が消えます。電子は古典的な2本の帯状に分布します。";
+          "経路観測器がONのため「どちらのスリットを通ったか」の情報が環境に刻まれ、2つの経路間の位相干渉が消える。電子は古典的な2本の帯状に分布する。";
       } else {
         modeOut.textContent = "波の干渉縞";
         modeOut.className = "metric-value is-blue";
         insightEl.textContent =
-          "経路を観測しないため、1個ずつ撃った電子でも両方のスリットを波として同時に通り自分自身と干渉します。500〜1000個蓄積すると明暗の干渉縞がくっきり浮かび上がります。";
+          "経路を観測しないため、1個ずつ撃った電子でも波として両方のスリットを同時に通り、自分自身と干渉する。500〜1000個蓄積すると明暗の干渉縞が浮かび上がる。";
       }
     }
 
@@ -812,13 +812,13 @@ window.QUANTUM_ATLAS_SIMS = (function () {
     const insightEl = document.getElementById("well-insight");
 
     const STATES = {
-      "1": { modes: [1], label: "|1⟩（基底状態）", energy: "1.0 E₁", desc: "最もエネルギーが低い基底状態（零点エネルギー E₁）。確率密度 |ψ|² は時間変化しない定常状態です。" },
-      "2": { modes: [2], label: "|2⟩（第1励起状態）", energy: "4.0 E₁", desc: "中央に節（確率ゼロの点）が1つ現れ、エネルギーは基底状態の4倍 (2² = 4) になります。" },
-      "3": { modes: [3], label: "|3⟩（第2励起状態）", energy: "9.0 E₁", desc: "節が2つに増え、波長が短くなるほど運動エネルギーが n² に比例して急増 (9 E₁) します。" },
-      "4": { modes: [4], label: "|4⟩（第3励起状態）", energy: "16.0 E₁", desc: "高励起状態。山が4つ並び、確率の極大点が等間隔に分布します。" },
-      "1+2": { modes: [1, 2], label: "(|1⟩ + |2⟩) / √2", energy: "平均 2.5 E₁", desc: "異なるエネルギー固有状態の重ね合わせ！位相差 ΔE·t/ħ のうなりによって、確率密度 |ψ(x,t)|² が井戸の中を左右へ往復振動します。" },
-      "1+3": { modes: [1, 3], label: "(|1⟩ + |3⟩) / √2", energy: "平均 5.0 E₁", desc: "|1⟩ と |3⟩ の重ね合わせ。中央に集中した状態と左右2つに割れた状態を高速に呼吸するように往復します。" },
-      "2+3": { modes: [2, 3], label: "(|2⟩ + |3⟩) / √2", energy: "平均 6.5 E₁", desc: "エネルギー差 ΔE = 5 E₁ の速い振動。波の干渉こそが量子系の「動き」を生む原動力です。" }
+      "1": { modes: [1], label: "|1⟩（基底状態）", energy: "1.0 E₁", desc: "最もエネルギーが低い基底状態（零点エネルギー E₁）。確率密度 |ψ|² が時間変化しない定常状態。" },
+      "2": { modes: [2], label: "|2⟩（第1励起状態）", energy: "4.0 E₁", desc: "中央に節（確率ゼロの点）が1つ現れ、エネルギーは基底状態の4倍 (2² = 4)。" },
+      "3": { modes: [3], label: "|3⟩（第2励起状態）", energy: "9.0 E₁", desc: "節が2つに増え、波長が短くなるほど運動エネルギーが n² に比例して急増 (9 E₁)。" },
+      "4": { modes: [4], label: "|4⟩（第3励起状態）", energy: "16.0 E₁", desc: "高励起状態。山が4つ並び、確率の極大点が等間隔に分布。" },
+      "1+2": { modes: [1, 2], label: "(|1⟩ + |2⟩) / √2", energy: "平均 2.5 E₁", desc: "異なるエネルギー固有状態の重ね合わせ。位相差 ΔE·t/ħ のうなりで、確率密度 |ψ(x,t)|² が井戸の中を左右へ往復振動する。" },
+      "1+3": { modes: [1, 3], label: "(|1⟩ + |3⟩) / √2", energy: "平均 5.0 E₁", desc: "|1⟩ と |3⟩ の重ね合わせ。中央に集中した状態と左右2つに割れた状態を高速に往復する。" },
+      "2+3": { modes: [2, 3], label: "(|2⟩ + |3⟩) / √2", energy: "平均 6.5 E₁", desc: "エネルギー差 ΔE = 5 E₁ の速い振動。波の干渉が量子系の「動き」を生む原動力。" }
     };
 
     let currentKey = "1+2";
@@ -1040,13 +1040,13 @@ window.QUANTUM_ATLAS_SIMS = (function () {
 
       if (dx < 0.55) {
         insightEl.textContent =
-          "位置の広がり Δx を極端に狭く絞り込んだため、波束を作るのに極めて幅広い波数（運動量 Δp）の波を重ね合わせる必要が生じ、運動量分布が大きく横に広がっています。";
+          "位置の広がり Δx を極端に絞ったため、波束の構成に極めて幅広い波数（運動量 Δp）の波の重ね合わせが必要になり、運動量分布が大きく広がる。";
       } else if (dx > 1.65) {
         insightEl.textContent =
-          "波が空間的に長く広がっているため波長（運動量）は非常に精密に定まります（Δp が鋭いピーク）が、その代わり「粒子がどこにいるか (Δx)」は広範囲にぼやけます。";
+          "波が空間的に長く広がるため波長（運動量）は精密に定まる（Δp が鋭いピーク）が、「粒子がどこにいるか (Δx)」は広範囲にぼやける。";
       } else {
         insightEl.textContent =
-          "位置と運動量はフーリエ変換の双対関係にあります。片方を半分に絞ると、もう片方は必ず2倍に広がり、積 Δx·Δp は常に ħ/2 以上に保たれます。";
+          "位置と運動量はフーリエ変換の双対関係にあります。片方を半分に絞ると、もう片方は必ず2倍に広がり、積 Δx·Δp は常に ħ/2 以上に保たれる。";
       }
 
       const { ctx, w, h } = setupCanvas(canvas);
@@ -1247,10 +1247,10 @@ window.QUANTUM_ATLAS_SIMS = (function () {
 
       if (E < V0) {
         insightEl.textContent =
-          `粒子エネルギー E (${E.toFixed(2)} eV) < 障壁高さ V₀ (${V0.toFixed(2)} eV)。古典力学なら透過率は 0% ですが、量子波は障壁内で指数減衰しつつ染み出し、${(T * 100).toFixed(2)}% の確率で通り抜けます。`;
+          `粒子エネルギー E (${E.toFixed(2)} eV) < 障壁高さ V₀ (${V0.toFixed(2)} eV)。古典力学なら透過率は 0% だが、量子波は障壁内で指数減衰しつつ染み出し、${(T * 100).toFixed(2)}% の確率で通り抜ける。`;
       } else {
         insightEl.textContent =
-          `E ≥ V₀ ですが、量子力学では壁の上でも波のインピーダンス不整合により一部が反射 (${(R * 100).toFixed(1)}%) されます。特定の幅で透過率 100% になる「共鳴透過」も起こります。`;
+          `E ≥ V₀ でも、量子力学では波のインピーダンス不整合により一部が反射 (${(R * 100).toFixed(1)}%) される。特定の幅で透過率 100% になる「共鳴透過」も起こる。`;
       }
     }
 
@@ -1648,7 +1648,7 @@ window.QUANTUM_ATLAS_SIMS = (function () {
       const absDiff = Math.abs(((degA - degB) % 360 + 360) % 360);
       const minDiff = Math.min(absDiff, 360 - absDiff);
       bellInsight.textContent =
-        `角度差 ${minDiff.toFixed(0)}° での量子理論相関は E = −cos(Δθ) = ${theoryE.toFixed(3)}。同じ軸 (0°) なら100%逆向きに揃い、CHSH の最適角の組 (0°, 45°, 90°, 135°) で S = 2√2 ≈ 2.828 となり、古典的上限 2.0 を明確に破ります。`;
+        `角度差 ${minDiff.toFixed(0)}° での量子理論相関は E = −cos(Δθ) = ${theoryE.toFixed(3)}。同じ軸 (0°) なら100%逆向きに揃い、CHSH の最適角の組 (0°, 45°, 90°, 135°) で S = 2√2 ≈ 2.828 となり、古典的上限 2.0 を明確に破る。`;
 
       drawBell();
     }
