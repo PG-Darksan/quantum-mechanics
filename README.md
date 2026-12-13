@@ -2,7 +2,7 @@
 
 量子力学の基礎から現代の量子コンピュータまでを、**8つの動く物理シミュレーター・数式解説・用語辞書・クイズ**で直感的に学べる日本語Webサイトです。
 
-- **公開サイト (GitHub Pages)**: https://pg-darksan.github.io/quantum-mechanics/
+- **公開サイト (GitHub Pages)**: https://quantum-mechanics.hisator-notebook.com/
 - **スポンサーリンク**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主なコンテンツ
