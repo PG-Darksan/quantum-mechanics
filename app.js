@@ -425,7 +425,7 @@
 
       const shown = hits.slice(0, 14);
       if (!shown.length) {
-        resultsEl.innerHTML = `<p style="padding:14px;color:var(--text-muted);font-size:0.88rem;">「${escapeHtml(rawQuery)}」に一致する項目は見つかりませんでした。</p>`;
+        resultsEl.innerHTML = `<p style="padding:14px;color:var(--text-muted);font-size:0.88rem;">「${escapeHtml(rawQuery)}」に一致する項目なし</p>`;
         return;
       }
 
